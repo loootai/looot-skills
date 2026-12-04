@@ -71,10 +71,10 @@ Run each as `job:<id>` with `fallback`.
 | Find the email of Jane Doe at Acme | `people.email.find` | name and domain, or a LinkedIn URL |
 | Is this email real? | `people.email.verify` | the email |
 | Get her phone number | `people.phone.find` | LinkedIn URL, or name and company |
-| Tell me about acme.com | `company.enrich` | the domain |
+| Tell me about example.com | `company.enrich` | the domain |
 | Find SaaS companies in France, 50 to 200 people | `company.search` | the filters |
 | Find marketing heads at these companies | `people.search` | company and title |
-| Who works at acme.com? | `people.domain.search` | the domain |
+| Who works at example.com? | `people.domain.search` | the domain |
 | What tech does this site use? | `company.technographics` | the domain |
 | Is Acme hiring? | `jobs.company` | the company |
 | What does Google show for this keyword? | `google.serp.organic` | keyword and country |
