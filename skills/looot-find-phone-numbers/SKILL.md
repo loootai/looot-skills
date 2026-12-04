@@ -11,7 +11,7 @@ This skill needs the looot skill set up first: https://looot.ai/skill.md
 
 ## Ask for these inputs
 
-The job takes a LinkedIn profile URL, an email, or a name and a company domain. Example: the profile URL of the person, shown here as <linkedin profile URL>.
+The job takes a LinkedIn profile URL, an email, or a name and a company domain. Example: the profile URL of the person, shown here as `<linkedin profile URL>`.
 
 - A LinkedIn profile URL, an email, or a name with a company domain
 

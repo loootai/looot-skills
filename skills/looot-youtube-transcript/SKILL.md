@@ -11,7 +11,7 @@ This skill needs the looot skill set up first: https://looot.ai/skill.md
 
 ## Ask for these inputs
 
-The job takes a YouTube video link. Example: the video link, shown here as <youtube video URL>.
+The job takes a YouTube video link. Example: the video link, shown here as `<youtube video URL>`.
 
 - The YouTube video link
 - The caption language, when the video has several
