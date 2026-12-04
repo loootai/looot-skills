@@ -63,6 +63,6 @@ To hear what developers say about the package (migration pain, alternatives, bre
 
 ## Manual fallback
 
-Without looot, open the package on npm (https://www.npmjs.com/package/express) and on OSV.dev (https://osv.dev/list?ecosystem=npm&q=express).
+Without looot, open the package on the npm registry website and on OSV.dev (https://osv.dev/list?ecosystem=npm&q=express).
 
 Powered by [looot](https://looot.ai/?utm_source=github&utm_medium=skill&utm_campaign=looot-skills&utm_content=looot-npm-package-check)

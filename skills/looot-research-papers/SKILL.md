@@ -42,13 +42,13 @@ Trimmed from a real run on 2026-11-15 (`outcome: "hit"`, cost $0). 5,556 works m
   "results": [
     {"title": "CRISPR-Cas9 Editing of the HBG1 and HBG2 Promoters to Treat Sickle Cell Disease",
      "authors": ["Akshay Sharma", "Jaap Jan Boelens"], "source": "New England Journal of Medicine",
-     "publication_year": 2023, "cited_by_count": 193, "is_oa": true, "doi": "https://doi.org/10.1056/nejmoa2215643"},
+     "publication_year": 2023, "cited_by_count": 193, "is_oa": true, "doi": "10.1056/nejmoa2215643"},
     {"title": "CRISPR Therapy of Sickle Cell Disease: The Dawning of the Gene Editing Era",
      "authors": ["Eli Y. Adashi", "Philip A. Gruppuso"], "source": "The American Journal of Medicine",
-     "publication_year": 2024, "cited_by_count": 51, "is_oa": true, "doi": "https://doi.org/10.1016/j.amjmed.2023.12.018"},
+     "publication_year": 2024, "cited_by_count": 51, "is_oa": true, "doi": "10.1016/j.amjmed.2023.12.018"},
     {"title": "CRISPR/Cas9-based gene-editing technology for sickle cell disease",
      "authors": ["Liangliang Ma", "Shanglun Yang"], "source": "Gene",
-     "publication_year": 2023, "cited_by_count": 46, "is_oa": false, "doi": "https://doi.org/10.1016/j.gene.2023.147480"}
+     "publication_year": 2023, "cited_by_count": 46, "is_oa": false, "doi": "10.1016/j.gene.2023.147480"}
   ]
 }
 ```
