@@ -1,6 +1,6 @@
 # looot-skills
 
-> Agent skills for looot: 10 skills that run free, 20 paid data jobs and the base skill. Install with npx skills add loootai/looot-skills, or as a Claude Code plugin with /plugin marketplace add loootai/looot-skills then /plugin install looot-skills@looot-skills.
+> Agent skills for looot: 10 skills that run free, 29 paid data jobs and the base skill. Install with npx skills add loootai/looot-skills, or as a Claude Code plugin with /plugin marketplace add loootai/looot-skills then /plugin install looot-skills@looot-skills.
 
 looot is one key and one prepaid balance for 4,392 data API endpoints from 324 providers. The agent searches the catalog, sees the price before it runs, and pays per call. A new account gets $2 of credit once, so the first paid runs need no top-up; after that, top-ups are $5 minimum. Searching and inspecting are free, and $0 endpoints run even at a $0 balance.
 

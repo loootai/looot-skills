@@ -1,6 +1,6 @@
 {
   "name": "looot-skills",
-  "description": "looot for Claude Code: the looot plugin (MCP server, core skill, three commands) and 31 agent skills, 10 free and 20 paid data jobs, plus the base skill.",
+  "description": "looot for Claude Code: the looot plugin (MCP server, core skill, three commands) and 40 agent skills, 10 free and 29 paid data jobs, plus the base skill.",
   "owner": {
     "name": "looot",
     "url": "https://looot.ai"
@@ -27,7 +27,7 @@
     {
       "name": "looot-skills",
       "source": "./",
-      "description": "31 looot skills. 10 run free (tech stack, CVE check, clinical trials, LEI, SEC filings, papers, npm check, vehicle recalls, FDA recalls, sanctions). 20 are paid data jobs.",
+      "description": "40 looot skills. 10 run free (tech stack, CVE check, clinical trials, LEI, SEC filings, papers, npm check, vehicle recalls, FDA recalls, sanctions). 29 are paid data jobs.",
       "version": "0.2.0",
       "category": "data",
       "keywords": [

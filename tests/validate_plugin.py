@@ -1,6 +1,6 @@
 """Checks the plugin layout and the skill files.
 
-Two plugins: looot-skills (the repo root, all 31 skills) and looot (plugins/claude-code/looot,
+Two plugins: looot-skills (the repo root, all 40 skills) and looot (plugins/claude-code/looot,
 the MCP server, the core skill and three commands), plus the Codex copy of looot in
 plugins/codex/looot, whose skills must match scripts/build-plugins.py and whose listing must fit
 the OpenAI submission limits.

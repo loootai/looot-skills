@@ -2,7 +2,7 @@
   "name": "looot-skills",
   "displayName": "looot skills",
   "version": "0.2.0",
-  "description": "31 looot agent skills. 10 run free on $0 endpoints, 20 are paid data jobs (emails, enrichment, SERP, reviews, ads), plus the base skill. Searching and inspecting are free.",
+  "description": "40 looot agent skills. 10 run free on $0 endpoints, 29 are paid data jobs (emails, enrichment, SERP, reviews, ads), plus the base skill. Searching and inspecting are free.",
   "author": {
     "name": "looot",
     "url": "https://looot.ai"

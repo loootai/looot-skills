@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero.png" alt="looot-skills: agent skills for looot, 10 free and 20 paid data jobs" width="100%"></p>
+<p align="center"><img src="assets/hero.png" alt="looot-skills: agent skills for looot, 10 free and 29 paid data jobs" width="100%"></p>
 
 # looot skills
 
@@ -6,7 +6,7 @@
 
 Agent skills for [looot](https://looot.ai/?utm_source=github&utm_medium=readme&utm_campaign=looot-skills): one key and one prepaid balance for 4,392 data API endpoints from 324 providers. Each folder under `skills/` is one skill in the [Agent Skills](https://agentskills.io) format (`SKILL.md` with `name` and `description` frontmatter). The agent searches the catalog, sees the price before it runs, and pays per call. A failed call costs nothing.
 
-There are 31 skills. Ten of them run free. Twenty are paid data jobs. `looot` is the base skill.
+There are 40 skills. Ten of them run free. Twenty-nine are paid data jobs. `looot` is the base skill.
 
 ## The looot plugin for Claude Code and Codex
 
@@ -88,7 +88,7 @@ Pick one of three ways.
 npx skills add loootai/looot-skills
 ```
 
-**As a Claude Code plugin.** Installs all 31 skills and the looot MCP server in one go. The repo root is the plugin (`.claude-plugin/plugin.json`), so the plugin ships the same `skills/` folder.
+**As a Claude Code plugin.** Installs all 40 skills and the looot MCP server in one go. The repo root is the plugin (`.claude-plugin/plugin.json`), so the plugin ships the same `skills/` folder.
 
 ```
 /plugin marketplace add loootai/looot-skills
