@@ -19,7 +19,7 @@ looot is one key and one prepaid balance for 4,392 data API endpoints from 324 p
 
 ## Paid skills (paid per call: $2 of credit once for a new account, then $5 top-ups)
 
-looot-ai-search-visibility, looot-amazon-product, looot-backlink-checker, looot-company-email-format, looot-company-list-builder, looot-domain-keywords, looot-email-verification, looot-enrich-a-company, looot-enrich-a-person, looot-find-phone-numbers, looot-find-professional-emails, looot-google-maps-reviews, looot-google-serp, looot-job-postings, looot-keyword-volume, looot-local-business-search, looot-meta-ads-library, looot-reddit-search, looot-tiktok-search, looot-youtube-transcript
+looot-ai-search-visibility, looot-amazon-product, looot-backlink-checker, looot-company-email-format, looot-company-list-builder, looot-domain-keywords, looot-email-verification, looot-enrich-a-company, looot-enrich-a-person, looot-find-phone-numbers, looot-find-professional-emails, looot-google-maps-reviews, looot-google-serp, looot-job-postings, looot-keyword-volume, looot-local-business-search, looot-meta-ads-library, looot-reddit-search, looot-tiktok-search, looot-youtube-transcript, looot-ad-creative-generator, looot-amazon-review-analyzer, looot-competitor-linkedin-post-watch, looot-docs-scraped-to-markdown, looot-influencer-shortlist, looot-landing-page-teardown, looot-programmatic-pages-from-keywords, looot-tiktok-ad-swipe-file, looot-website-agent-readiness-check
 
 ## Install
 

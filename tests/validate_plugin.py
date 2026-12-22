@@ -123,7 +123,7 @@ for name in repo_skills:
         errors.append(f"{name}: no cost line")
 
 if len(free) != 10: errors.append(f"expected 10 free skills, found {len(free)}")
-if len(paid) != 20: errors.append(f"expected 20 paid skills, found {len(paid)}")
+if len(paid) != 29: errors.append(f"expected 29 paid skills, found {len(paid)}")
 
 # Repo-wide text rules
 for f in root.rglob("*"):
