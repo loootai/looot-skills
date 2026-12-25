@@ -1,6 +1,6 @@
 """Checks the plugin layout and the skill files.
 
-Two plugins: looot-skills (the repo root, all 31 skills) and looot (plugins/claude-code/looot,
+Two plugins: looot-skills (the repo root, all 40 skills) and looot (plugins/claude-code/looot,
 the MCP server, the core skill and three commands), plus the Codex copy of looot in
 plugins/codex/looot, whose skills must match scripts/build-plugins.py and whose listing must fit
 the OpenAI submission limits.
@@ -123,7 +123,7 @@ for name in repo_skills:
         errors.append(f"{name}: no cost line")
 
 if len(free) != 10: errors.append(f"expected 10 free skills, found {len(free)}")
-if len(paid) != 20: errors.append(f"expected 20 paid skills, found {len(paid)}")
+if len(paid) != 29: errors.append(f"expected 29 paid skills, found {len(paid)}")
 
 # Repo-wide text rules
 for f in root.rglob("*"):

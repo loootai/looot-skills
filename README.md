@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero.png" alt="looot-skills: agent skills for looot, 10 free and 20 paid data jobs" width="100%"></p>
+<p align="center"><img src="assets/hero.png" alt="looot-skills: agent skills for looot, 10 free and 29 paid data jobs" width="100%"></p>
 
 # looot skills
 
@@ -6,7 +6,7 @@
 
 Agent skills for [looot](https://looot.ai/?utm_source=github&utm_medium=readme&utm_campaign=looot-skills): one key and one prepaid balance for 4,392 data API endpoints from 324 providers. Each folder under `skills/` is one skill in the [Agent Skills](https://agentskills.io) format (`SKILL.md` with `name` and `description` frontmatter). The agent searches the catalog, sees the price before it runs, and pays per call. A failed call costs nothing.
 
-There are 31 skills. Ten of them run free. Twenty are paid data jobs. `looot` is the base skill.
+There are 40 skills. Ten of them run free. Twenty-nine are paid data jobs. `looot` is the base skill.
 
 ## The looot plugin for Claude Code and Codex
 
@@ -64,6 +64,15 @@ These run on paid provider endpoints. Searching and inspecting are free. A run n
 | `looot-reddit-search` | Search Reddit | paid per call |
 | `looot-tiktok-search` | Search TikTok | paid per call |
 | `looot-youtube-transcript` | Get a YouTube transcript | paid per call |
+| `looot-ad-creative-generator` | Writes ad angles for your product and generates square images for each, with headline and caption options | paid per call, quoted before each run |
+| `looot-amazon-review-analyzer` | Reads the reviews of an Amazon product and reports the top complaints and most praised features with example quotes | paid per call, quoted before each run |
+| `looot-competitor-linkedin-post-watch` | Reads each competitor's LinkedIn company page and searches posts that name them, then lists the new posts from the week | paid per call, quoted before each run |
+| `looot-docs-scraped-to-markdown` | Scrapes a docs site and saves every page as clean markdown, with one folder per section | paid per call, quoted before each run |
+| `looot-influencer-shortlist` | Finds creators in a niche by audience size and lists channel link, audience and contact email for each | paid per call, quoted before each run |
+| `looot-landing-page-teardown` | Reads a landing page and lists its tech stack, headline, offer, proof and call to action, then suggests what to test | paid per call, quoted before each run |
+| `looot-programmatic-pages-from-keywords` | Turns a keyword list into one page draft per keyword from one template, with title, headline, intro and FAQ | paid per call, quoted before each run |
+| `looot-tiktok-ad-swipe-file` | Searches TikTok ads in your category and saves the newest into a swipe file with hook line, format and link | paid per call, quoted before each run |
+| `looot-website-agent-readiness-check` | Scores a website from 0 to 100 on 19 checks for AI agents, gives a level from 0 to 5 and the fix for each failing check | paid per call, quoted before each run |
 
 Each free skill ends with a "Next step" that names one of these paid jobs, for example `looot-website-tech-stack` leads to `looot-company-list-builder`.
 
@@ -79,7 +88,7 @@ Pick one of three ways.
 npx skills add loootai/looot-skills
 ```
 
-**As a Claude Code plugin.** Installs all 31 skills and the looot MCP server in one go. The repo root is the plugin (`.claude-plugin/plugin.json`), so the plugin ships the same `skills/` folder.
+**As a Claude Code plugin.** Installs all 40 skills and the looot MCP server in one go. The repo root is the plugin (`.claude-plugin/plugin.json`), so the plugin ships the same `skills/` folder.
 
 ```
 /plugin marketplace add loootai/looot-skills
